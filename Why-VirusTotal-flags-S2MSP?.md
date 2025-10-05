@@ -8,7 +8,7 @@ Since September 2025, [🛡️VirusTotal](https://www.virustotal.com) reports fo
 
 The detections are due to the **SMS permissions** that S2MSP requires for its core functionality as an SMS proxy.
 
-* **AhnLab-V3** and **Ikarus** both specifically flag the software based on its SMS-related permissions, classifying it as **PUP/Android.SMSAgent.1309219** and **Trojan-SMS.AndroidOS.FakeInst**, respectively. These generic labels are triggered by the legitimate use of SMS functions within our app.
+* **AhnLab-V3** and **Ikarus** both specifically flag the software based on its SMS-related permissions, classifying it as **PUP/Android.SMSAgent.1309219** and **Trojan-SMS.AndroidOS.FakeInst**, respectively. These generic labels are triggered by the legitimate use of SMS functions within the S2MSP app.
 
 * **Google** provides an unspecific **"Detected"** warning. Given that the other detailed warnings point directly to the SMS permissions, we strongly **suppose** that Google's flag is also related to the necessary SMS capabilities of the application.
 
