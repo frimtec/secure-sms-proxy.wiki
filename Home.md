@@ -1,1 +1,2 @@
 * [Why Secure‐SMS‐Proxy (S2MSP) is Safe](https://github.com/frimtec/secure-sms-proxy/wiki/Why-Secure%E2%80%90SMS%E2%80%90Proxy-(S2MSP)-is-Safe)
+* [Why VirusTotal flags S2MSP](https://github.com/frimtec/secure-sms-proxy/wiki/Why-VirusTotal-flags-S2MSP%3F)
