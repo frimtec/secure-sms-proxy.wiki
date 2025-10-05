@@ -14,7 +14,7 @@ The detections are due to the **SMS permissions** that S2MSP requires for its co
 
 ---
 
-## The Verdict: Not an Issue
+## Conclusion
 
 The flagged permissions are **essential** for S2MSP to perform its function as an SMS proxy. The scanners are misinterpreting the S2MSP application's legitimate, required access to SMS features as potentially malicious behavior because it mirrors the *type* of permissions requested by true SMS malware. This is a common occurrence with tools that perform core operating system functions like sending or receiving SMS.
 
