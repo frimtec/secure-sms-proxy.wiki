@@ -1,6 +1,6 @@
 ## Understanding the 🛡️VirusTotal Flags
 
-Since September 2025, [🛡️VirusTotal](https://www.virustotal.com) reports for S2MSP releases (e.g., [[release 3.5.5](https://www.virustotal.com/gui/file/e21b40a5daed7d60667d381e74f8c40f1f0e31e39ed2c0bd17611391ed53ec82/detection/f-e21b40a5daed7d60667d381e74f8c40f1f0e31e39ed2c0bd17611391ed53ec82-1759082541)](https://www.virustotal.com/gui/file/e21b40a5daed7d60667d381e74f8c40f1f0e31e39ed2c0bd17611391ed53ec82/detection/f-e21b40a5daed7d60667d381e74f8c40f1f0e31e39ed2c0bd17611391ed53ec82-1759082541)) have shown a low rate of detection, specifically **3 out of 67** scanners flagging the file as potentially malicious. This is known as a **'false positive'**.
+Since September 2025, [🛡️VirusTotal](https://www.virustotal.com) reports for S2MSP releases (e.g., [release 3.5.5](https://www.virustotal.com/gui/file/e21b40a5daed7d60667d381e74f8c40f1f0e31e39ed2c0bd17611391ed53ec82/detection/f-e21b40a5daed7d60667d381e74f8c40f1f0e31e39ed2c0bd17611391ed53ec82-1759082541)) have shown a low rate of detection, specifically **3 out of 67** scanners flagging the file as potentially malicious. This is known as a **'false positive'**.
 
 ---
 
